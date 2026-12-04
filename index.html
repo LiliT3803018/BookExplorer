@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1>📚 Book Explorer</h1>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#explore">Explore Books</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Welcome Section -->
+    <main>
+
+        <section id="home" class="hero">
+            <h2>Find Your Next Favorite Book</h2>
+
+            <p>
+                Discover new stories, explore authors,
+                and find books you'll love.
+            </p>
+
+            <!-- Search Section -->
+            <form id="searchForm" class="search-container">
+
+                <select id="searchType">
+                    <option value="title">Book Title</option>
+                    <option value="author">Author</option>
+                    <option value="genre">Genre</option>
+                </select>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for books..."
+                    required
+                >
+
+                <button type="submit">Search</button>
+
+            </form>
+        </section>
+
+        <!-- Book Results -->
+        <section id="explore" class="books-section">
+
+            <h2>Explore Books</h2>
+
+            <p id="searchMessage">
+                Search for a title, author, or genre to get started.
+            </p>
+
+            <div id="bookResults" class="book-grid">
+
+                <!-- Book search results will appear here -->
+
+            </div>
+
+            <!-- Pagination -->
+            <div id="pagination" class="pagination"></div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+
+            <h2>About Book Explorer</h2>
+
+            <p>
+                Book Explorer helps readers discover books
+                by searching for titles, authors, and genres.
+                Explore new stories and find your next
+                favorite read!
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Book Explorer. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
