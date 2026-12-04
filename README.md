@@ -63,6 +63,10 @@ The project will be hosted using GitHub Pages.
 
 A live website link will be added after deployment.
 
+## Live Website URL
+
+https://lilit3803018.github.io/BookExplorer/
+
 ## Author
 
 Book Explorer – 7B - Capstone Final Project
